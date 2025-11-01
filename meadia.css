@@ -1,0 +1,151 @@
+/* 📱 الموبايل والتابلت */
+@media (max-width: 768px) {
+  /* تصفير عام */
+  body {
+    overflow-x: hidden;
+  }
+
+  /* الهيدر */
+  header {
+    height: auto;
+    background-attachment: scroll;
+  }
+
+  /* اللوجو والقائمة */
+  .logo {
+    float: none;
+    text-align: center;
+    font-size: 30px;
+    margin: 10px 0;
+  }
+
+  .main-nav {
+    float: none;
+    text-align: center;
+    margin: 10px 0;
+  }
+
+  .main-nav ul {
+    padding: 0;
+  }
+
+  .main-nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .main-nav ul li a {
+    font-size: 25px;
+  }
+
+  /* القسم الرئيسي (hero) */
+  .hero {
+    width: 95%;
+    margin: 50px auto;
+  }
+
+  .hero h1 {
+    font-size: 50px;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+
+  .hero button {
+    font-size: 22px;
+    padding: 10px 20px;
+  }
+
+  /* قسم Simple & Pure Design */
+  .cc {
+    padding: 50px 20px;
+  }
+
+  .cc h1 {
+    font-size: 35px;
+  }
+
+  .cc p {
+    font-size: 18px;
+  }
+
+  /* الكروت (our pages) */
+  .ll {
+    height: auto;
+    padding: 40px 0;
+  }
+
+  .flt {
+    float: none;
+    width: 90%;
+    margin: 20px auto;
+    padding: 30px;
+  }
+
+  .flt img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .flt h2 {
+    font-size: 22px;
+  }
+
+  /* الجاليري */
+  .house {
+    width: 100%;
+  }
+
+  .sum .pic {
+    width: 90%;
+    margin: 10px auto;
+    float: none;
+  }
+
+  .sum .overlay img {
+    width: 20%;
+  }
+
+  /* نموذج الاتصال */
+  .home {
+    height: auto;
+    padding: 40px 0;
+  }
+
+  .home table {
+    width: 90%;
+  }
+
+  .home h2 {
+    font-size: 35px;
+  }
+
+  .home p {
+    font-size: 18px;
+  }
+
+  .home table input,
+  .home table textarea {
+    width: 100%;
+  }
+
+  .home table button {
+    width: 100%;
+    padding: 12px;
+  }
+
+  /* الفوتر */
+  footer {
+    text-align: center;
+  }
+
+  .k h3 {
+    font-size: 30px;
+  }
+
+  .mmm .k .ic img {
+    float: none;
+    margin: 10px;
+  }
+}
